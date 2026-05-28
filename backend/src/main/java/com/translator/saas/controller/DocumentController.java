@@ -47,7 +47,7 @@ public class DocumentController {
         }
 
         // 2. Translate extracted text
-        String translatedText = geminiTranslationService.translate(extractedText, sourceLang, targetLang, false);
+        String translatedText = geminiTranslationService.translate(extractedText, sourceLang, targetLang, null);
 
         return ResponseEntity.ok(Map.of(
                 "extractedText", extractedText,

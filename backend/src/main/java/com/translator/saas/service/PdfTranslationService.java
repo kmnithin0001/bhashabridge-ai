@@ -39,7 +39,7 @@ public class PdfTranslationService {
             }
 
             // Translate the extracted text using our specialized regional prompts
-            return geminiTranslationService.translate(truncatedText, sourceLang, targetLang, false);
+            return geminiTranslationService.translate(truncatedText, sourceLang, targetLang, null);
         } catch (Exception e) {
             logger.error("Error processing PDF translation: {}", e.getMessage());
             return "Failed to parse and translate PDF: " + e.getMessage() + "\n\nEnsure this is a digital text PDF.";
