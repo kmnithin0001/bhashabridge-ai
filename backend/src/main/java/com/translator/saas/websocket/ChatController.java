@@ -39,7 +39,7 @@ public class ChatController {
                         chatMessage.getContent(),
                         chatMessage.getSourceLang(),
                         chatMessage.getTargetLang(),
-                        true // Enable multi-dialect regional slang handling by default in conversation modes
+                        null
                 );
                 chatMessage.setTranslatedContent(translation);
 
